@@ -1,0 +1,17 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+p{color:rgb(132, 36, 137);
+text-align: center;
+}
+
+span{
+background-color: rgb(224, 58, 188);
+text-align: center;
+font-weight: bold; font-size: 2.5rem;
+}
+
+header 
+
